@@ -26,24 +26,28 @@
 <body>
 <main>
 
-<section lang="en">
+<section lang="en" id="en">
 <h1>Golaria Privacy Policy</h1>
-<p class="muted">Last updated: 26 October 2026 · <a href="#ar">العربية</a></p>
+<p class="muted">Last updated: 4 December 2026 · <a href="#ar">العربية</a> · <a href="#es">Español</a> · <a href="#fr">Français</a></p>
 
 <p>Golaria is a football trivia quiz app for iPhone, iPad and Android made by
 Mohammad Sami ("we", "us"). This page explains, in plain English, what data
 the app uses and what choices you have.</p>
+<p><strong>Who is responsible for your data (data controller):</strong>
+Mohammad Sami, <a href="mailto:mohammad.sami.apps@gmail.com">mohammad.sami.apps@gmail.com</a>.</p>
 
 <h2>The short version</h2>
 <ul>
   <li>There are no accounts. We never ask for your email or phone number.</li>
-  <li>We do not collect personal data ourselves, and we do not sell data.</li>
+  <li>We do not sell data. The only data we store ourselves is a nickname and
+      a random anonymous ID, used to run online rooms.</li>
   <li>Your scores and settings are stored only on your device.</li>
   <li>If you play an online room with friends, the nickname you type and your
       score in that room are shared with the other players in the room.</li>
   <li>The app shows ads from Google AdMob and uses Google Firebase to count
       how the app is used and to report crashes. Those Google services
       process some data, described below.</li>
+  <li>To delete your online data, see <a href="#delete">How to delete your data</a>.</li>
   <li>You can change your ad choices at any time in
       <strong>Settings → Ad privacy options</strong> in the app (where available)
       and in your phone's settings.</li>
@@ -56,21 +60,35 @@ erase them by deleting the app.</p>
 
 <h2>Playing online with friends</h2>
 <p>Online rooms use Google Firebase (Anonymous Authentication and Realtime
-Database). When you create or join a room, the app signs in with a random
-anonymous ID (no email, no password) and stores in the room: the nickname
-you type, your answers' scores and whether you are still connected. Only
-people who have the 4-digit room code can join and see this. A room expires
-after 2 hours and its data is then replaced by later rooms. Please do not
-use your full name or personal details as a nickname. To ask us to delete
-room data sooner, email us.</p>
+Database). The app signs in with a random anonymous ID (no email, no
+password, no account to create). When you create or join a room it stores in
+the room: the nickname you type, your answers' scores and whether you are
+still connected. This data is stored in our own Firebase Realtime Database.
+A room is joined with a 4-digit code (or QR code) shared by the host; there
+is no public list of rooms and no chat, and anyone who has the code can see
+the nickname and scores in that room. Please do not use your full name or
+personal details as a nickname; names with insults or offensive words are
+refused. If you report a player, we use the details you send us only to
+look into the report.</p>
+<p><strong>How long room data is kept.</strong> Room data is deleted when the
+host closes the room, and your own entry is removed when you leave it. A room
+is meant to last 2 hours; an expired room is removed the next time its host's
+app tidies up, or when its 4-digit code is next reused by a new room, which
+overwrites it. We run no server that deletes rooms automatically, so an
+abandoned room can stay in the database until one of those things happens.
+You can have it removed sooner with <a href="#delete">the steps below</a>.</p>
 <p>The camera is used only to scan a friend's room QR code. Nothing from the
 camera is saved or sent anywhere.</p>
 <p>"Same phone" games stay on your device and send nothing.</p>
 
 <h2>Advertising: Google AdMob</h2>
-<p>Golaria is free and paid for by ads (a banner at the bottom of the screen and
-full-screen ads between some rounds). The ads are provided by Google
-AdMob. To show and measure ads, Google may process:</p>
+<p>Golaria is free and paid for by ads: a banner at the bottom of the screen
+and optional rewarded videos. A rewarded video only plays when you tap a
+button that says so (for example "Play · watch a video" for more games,
+or "Hint · watch a video"); there are no full-screen ads you did not ask
+for. Everyone gets a free game every day, and if no video is available
+the game starts for free. The ads are provided by Google AdMob. To show and
+measure ads, Google may process:</p>
 <ul>
   <li>your device's advertising identifier (IDFA on iPhone, Advertising ID on
       Android), <strong>only if you allow it</strong>;</li>
@@ -101,7 +119,9 @@ app is used and to fix bugs. They collect:</p>
       version, app version, and a random app-instance identifier.</li>
 </ul>
 <p>This data is not linked to your name or contact details, and we do not use
-it to identify you.
+it to identify you. Firebase Analytics does not use your advertising
+identifier and its data is not used for advertising. Analytics data is kept for at most 14 months and crash
+reports for 90 days, then deleted by Google.
 Google's policy: <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a>.</p>
 
 <table>
@@ -127,10 +147,45 @@ advertising. The quickest ways to use these rights are:</p>
   <li>change or withdraw ad consent: <strong>Settings → Ad privacy options</strong> in the app;</li>
   <li>stop tracking: iOS Settings → Privacy &amp; Security → Tracking, or
       delete your Advertising ID on Android;</li>
-  <li>delete everything the app stored: delete the app.</li>
+  <li>delete your online name and anonymous ID: <strong>Settings → Online →
+      Delete online data</strong> in the app (see <a href="#delete">How to delete your data</a>);</li>
+  <li>delete everything the app stored on your device: delete the app.</li>
 </ul>
 <p>For anything else, email us and we will respond within 30 days. You may
 also complain to your local data-protection authority.</p>
+
+<h2>Who is responsible, and why we may use data (legal bases)</h2>
+<p>The data controller is Mohammad Sami, an individual developer
+(<a href="mailto:mohammad.sami.apps@gmail.com">mohammad.sami.apps@gmail.com</a>).
+Where the GDPR or UK GDPR applies, we rely on:</p>
+<ul>
+  <li><strong>Consent</strong> for personalised ads, the App Tracking
+      Transparency prompt on iPhone and iPad, and Google's consent message
+      (UMP) in the EEA, UK and Switzerland. You can withdraw it at any time
+      (see "Your rights" below);</li>
+  <li><strong>Legitimate interest</strong> for running online rooms (nickname
+      and anonymous ID), for crash reporting, and for basic analytics, so that
+      the app works, stays stable and can be improved. You can object at any
+      time by emailing us.</li>
+</ul>
+
+<h2 id="delete">How to delete your data</h2>
+<ul>
+  <li><strong>In the app:</strong> <strong>Settings → Online → Delete online
+      data</strong>. This deletes your anonymous ID and forgets the online
+      nickname stored on your phone. If you are in an online room, leave it
+      first (the back button): leaving removes your entry from the room. If you
+      cannot leave, or a finished room still shows your nickname, email us.</li>
+  <li><strong>By email:</strong> write to
+      <a href="mailto:mohammad.sami.apps@gmail.com?subject=Golaria%20data%20deletion">mohammad.sami.apps@gmail.com</a>
+      with the room code and nickname if you remember them, and we will delete
+      the room data within 30 days.</li>
+  <li><strong>Everything on your device</strong> (scores, settings): delete the app.</li>
+  <li><strong>Ad and analytics data held by Google:</strong> reset your
+      Advertising ID or use the controls linked under "Your rights".</li>
+</ul>
+<p>To report a player, use <strong>Settings → Help &amp; support</strong> or
+email us.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, we will update this page and the date at the top.</p>
@@ -141,32 +196,41 @@ also complain to your local data-protection authority.</p>
 
 <section lang="ar" id="ar">
 <h1>سياسة الخصوصية لتطبيق Golaria</h1>
-<p class="muted">آخر تحديث: 26 أكتوبر 2026</p>
+<p class="muted">آخر تحديث: 4 ديسمبر 2026 · <a href="#en">English</a> · <a href="#es">Español</a> · <a href="#fr">Français</a></p>
 
 <p>Golaria تطبيق مسابقات كرة قدم لأجهزة iPhone وiPad وAndroid من تطوير
 محمد سامي. توضح هذه الصفحة بلغة بسيطة البيانات التي يستخدمها التطبيق والخيارات المتاحة لك.</p>
+<p><strong>الجهة المسؤولة عن بياناتك (مراقب البيانات):</strong> محمد سامي، <a href="mailto:mohammad.sami.apps@gmail.com">mohammad.sami.apps@gmail.com</a>.</p>
 
 <h2>باختصار</h2>
 <ul>
   <li>لا توجد حسابات. لا نطلب بريدك الإلكتروني أو رقم هاتفك.</li>
-  <li>لا نجمع بيانات شخصية بأنفسنا، ولا نبيع أي بيانات.</li>
+  <li>لا نبيع أي بيانات. البيانات الوحيدة التي نخزّنها بأنفسنا هي اسم مستعار ومعرّف مجهول عشوائي، نستخدمهما لتشغيل الغرف عبر الإنترنت.</li>
   <li>نتائجك وإعداداتك محفوظة على جهازك فقط.</li>
   <li>إذا لعبت في غرفة عبر الإنترنت مع أصدقائك، فإن الاسم المستعار الذي تكتبه ونتيجتك في تلك الغرفة يظهران للاعبين الآخرين فيها.</li>
   <li>يعرض التطبيق إعلانات من Google AdMob، ويستخدم Google Firebase لمعرفة طريقة استخدام التطبيق والإبلاغ عن الأعطال.</li>
+  <li>لحذف بياناتك عبر الإنترنت راجع <a href="#delete-ar">كيف تحذف بياناتك</a>.</li>
   <li>يمكنك تغيير خيارات الإعلانات في أي وقت من <strong>الإعدادات ← خيارات خصوصية الإعلانات</strong> داخل التطبيق (حيثما كانت متاحة) ومن إعدادات هاتفك.</li>
 </ul>
 
 <h2>اللعب عبر الإنترنت مع الأصدقاء</h2>
 <p>تستخدم الغرف عبر الإنترنت خدمة Google Firebase (تسجيل دخول مجهول وقاعدة بيانات فورية).
 عند إنشاء غرفة أو الانضمام إليها يسجّل التطبيق دخولك بمعرّف عشوائي مجهول (بلا بريد ولا كلمة مرور)
-ويحفظ في الغرفة: الاسم المستعار الذي تكتبه ونقاطك وحالة اتصالك. لا يرى ذلك إلا من لديه رمز
-الغرفة المكوّن من 4 أرقام. تنتهي الغرفة بعد ساعتين وتُستبدل بياناتها بغرف لاحقة. لا تستخدم
-اسمك الكامل أو بياناتك الشخصية اسمًا مستعارًا. لطلب حذف بيانات الغرفة قبل ذلك راسلنا.</p>
+ويحفظ في الغرفة: الاسم المستعار الذي تكتبه ونقاطك وحالة اتصالك. تُخزَّن هذه البيانات في قاعدة بيانات
+Firebase Realtime Database الخاصة بنا. يتم الانضمام إلى الغرفة برمز من 4 أرقام (أو رمز QR) يشاركه المضيف؛
+لا توجد قائمة عامة بالغرف ولا محادثة، وكل من لديه الرمز يرى الاسم المستعار والنقاط في تلك الغرفة.
+لا تستخدم اسمك الكامل أو بياناتك الشخصية اسمًا مستعارًا. تُرفض الأسماء التي تحتوي على شتائم أو كلمات مسيئة.
+إذا أبلغت عن لاعب فإننا نستخدم ما ترسله لنا للنظر في البلاغ فقط.</p>
+<p><strong>مدة الاحتفاظ ببيانات الغرفة.</strong> تُحذف بيانات الغرفة عندما يغلقها المضيف، ويُحذف سجلّك منها عندما تغادرها.
+الغرفة مخصصة لتدوم ساعتين؛ وتُزال الغرفة المنتهية عند تنظيف تطبيق مضيفها في المرة التالية، أو عندما يُعاد استخدام
+رمزها المكوّن من 4 أرقام في غرفة جديدة فتحلّ محلها. لا نشغّل خادمًا يحذف الغرف تلقائيًا، لذا قد تبقى غرفة مهجورة
+في قاعدة البيانات إلى أن يحدث أحد هذين الأمرين. يمكنك طلب إزالتها أسرع بالخطوات في <a href="#delete-ar">القسم أدناه</a>.</p>
 <p>تُستخدم الكاميرا فقط لمسح رمز QR لغرفة صديقك، ولا يُحفظ منها أو يُرسل أي شيء.</p>
 <p>ألعاب «هاتف واحد» تبقى على جهازك ولا ترسل شيئًا.</p>
 
 <h2>الإعلانات (Google AdMob)</h2>
-<p>التطبيق مجاني وتموّله الإعلانات (شريط أسفل الشاشة وإعلانات بملء الشاشة بين بعض الجولات). قد تعالج Google معرّف الإعلانات في جهازك
+<p>التطبيق مجاني وتموّله الإعلانات: شريط أسفل الشاشة وفيديوهات مكافأة اختيارية لا تُعرض إلا عندما تضغط زرًا يقول ذلك
+(مثل «العب · شاهد فيديو» للحصول على ألعاب إضافية). يحصل الجميع على لعبة مجانية كل يوم، وإذا لم يتوفر فيديو تبدأ اللعبة مجانًا. قد تعالج Google معرّف الإعلانات في جهازك
 (IDFA على iPhone أو Advertising ID على Android) <strong>فقط إذا سمحت بذلك</strong>،
 إضافةً إلى تفاعلك مع الإعلانات، وموقع تقريبي مستنتج من عنوان IP، ومعلومات عامة عن الجهاز.</p>
 <p>على iPhone وiPad يطلب التطبيق إذنك قبل استخدام معرّف جهازك للإعلانات. إذا رفضت
@@ -191,8 +255,337 @@ also complain to your local data-protection authority.</p>
 <strong>الإعدادات ← خيارات خصوصية الإعلانات</strong>، أو أوقف التتبّع من إعدادات هاتفك، أو احذف
 التطبيق لحذف كل ما حفظه. لأي طلب آخر راسلنا وسنرد خلال 30 يومًا.</p>
 
+<h2>الجهة المسؤولة والأسس القانونية</h2>
+<p>مراقب البيانات هو محمد سامي، مطوّر فرد (<a href="mailto:mohammad.sami.apps@gmail.com">mohammad.sami.apps@gmail.com</a>).
+حيثما تنطبق اللائحة العامة لحماية البيانات (GDPR) أو نسختها البريطانية، نعتمد على:</p>
+<ul>
+  <li><strong>الموافقة</strong> للإعلانات المخصّصة، ولطلب إذن التتبّع (ATT) على iPhone وiPad، ولرسالة موافقة Google (UMP)
+      في الاتحاد الأوروبي والمملكة المتحدة وسويسرا. يمكنك سحبها في أي وقت (انظر «حقوقك»)؛</li>
+  <li><strong>المصلحة المشروعة</strong> لتشغيل الغرف عبر الإنترنت (الاسم المستعار والمعرّف المجهول)، وللإبلاغ عن الأعطال،
+      وللإحصاءات الأساسية، حتى يعمل التطبيق بثبات ويمكن تحسينه. يمكنك الاعتراض في أي وقت بمراسلتنا.</li>
+</ul>
+
+<h2 id="delete-ar">كيف تحذف بياناتك</h2>
+<ul>
+  <li><strong>من التطبيق:</strong> <strong>الإعدادات ← عبر الإنترنت ← حذف بيانات اللعب عبر الإنترنت</strong>.
+      يحذف ذلك معرّفك المجهول وينسى الاسم المستعار المحفوظ على هاتفك. إن كنت داخل غرفة فاخرج منها أولًا (زر الرجوع)
+      لأن المغادرة تزيل سجلّك من الغرفة. وإن تعذّر ذلك أو ظل اسمك ظاهرًا في غرفة منتهية فراسلنا.</li>
+  <li><strong>بالبريد:</strong> راسل
+      <a href="mailto:mohammad.sami.apps@gmail.com?subject=Golaria%20data%20deletion">mohammad.sami.apps@gmail.com</a>
+      واذكر رمز الغرفة والاسم المستعار إن تذكّرتهما، وسنحذف بيانات الغرفة خلال 30 يومًا.</li>
+  <li><strong>كل ما على جهازك</strong> (النتائج والإعدادات): احذف التطبيق.</li>
+  <li><strong>بيانات الإعلانات والإحصاءات لدى Google:</strong> أعد ضبط معرّف الإعلانات أو استخدم أدوات التحكم المذكورة في «حقوقك».</li>
+</ul>
+<p>للإبلاغ عن لاعب استخدم <strong>الإعدادات ← المساعدة والدعم</strong> أو راسلنا.</p>
+
 <h2>التواصل</h2>
 <p>محمد سامي · <a href="mailto:mohammad.sami.apps@gmail.com">mohammad.sami.apps@gmail.com</a></p>
+</section>
+
+<section lang="fr" id="fr">
+<h1>Politique de confidentialité de Golaria</h1>
+<p class="muted">Dernière mise à jour : 4 décembre 2026 · <a href="#en">English</a> · <a href="#ar">العربية</a> · <a href="#es">Español</a></p>
+
+<p>Golaria est une application de quiz de football pour iPhone, iPad et
+Android, éditée par Mohammad Sami («&#8239;nous&#8239;»). Cette page explique
+simplement quelles données l’application utilise et quels choix vous avez.
+En cas de différence, la version anglaise ci-dessus fait foi.</p>
+<p><strong>Responsable du traitement&#8239;:</strong> Mohammad Sami,
+<a href="mailto:mohammad.sami.apps@gmail.com">mohammad.sami.apps@gmail.com</a>.</p>
+
+<h2>En bref</h2>
+<ul>
+  <li>Il n’y a pas de compte. Nous ne demandons jamais votre e-mail ni votre numéro de téléphone.</li>
+  <li>Nous ne vendons aucune donnée. Les seules données que nous conservons nous-mêmes sont un pseudo et un identifiant anonyme aléatoire, utilisés pour faire fonctionner les salons en ligne.</li>
+  <li>Vos scores et vos réglages restent uniquement sur votre appareil.</li>
+  <li>Si vous jouez dans un salon en ligne avec des amis, le pseudo que vous
+      saisissez et votre score dans ce salon sont visibles par les autres joueurs du salon.</li>
+  <li>L’application affiche des publicités Google AdMob et utilise Google
+      Firebase pour mesurer l’utilisation et signaler les plantages.</li>
+  <li>Pour supprimer vos données en ligne, voir <a href="#delete-fr">Comment supprimer vos données</a>.</li>
+  <li>Vous pouvez modifier vos choix publicitaires à tout moment dans
+      <strong>Réglages → Confidentialité des pubs</strong> (si disponible) et
+      dans les réglages de votre téléphone.</li>
+</ul>
+
+<h2>Jouer en ligne entre amis</h2>
+<p>Les salons en ligne utilisent Google Firebase (authentification anonyme et
+Realtime Database). L’application se connecte avec un identifiant anonyme
+aléatoire (ni e-mail, ni mot de passe, ni compte à créer). Quand vous créez ou
+rejoignez un salon, elle y enregistre : le pseudo que vous saisissez, vos
+points et votre état de connexion. Ces données sont stockées dans notre
+propre base Firebase Realtime Database. On rejoint un salon avec un code à
+4&nbsp;chiffres (ou un QR code) partagé par l’hôte&#8239;; il n’existe ni liste
+publique de salons ni messagerie, et toute personne qui a le code voit les
+pseudos et les points de ce salon. N’utilisez pas votre nom complet ni
+d’informations personnelles comme pseudo ; les noms injurieux ou offensants
+sont refusés. Si vous signalez un joueur, nous n’utilisons les informations
+que vous nous envoyez que pour examiner ce signalement.</p>
+<p><strong>Durée de conservation des données d’un salon.</strong> Les données
+d’un salon sont supprimées quand l’hôte le ferme, et votre propre entrée est
+retirée quand vous le quittez. Un salon est prévu pour durer 2&nbsp;heures&#8239;;
+un salon expiré est supprimé la prochaine fois que l’application de son hôte
+fait le ménage, ou lorsque son code à 4&nbsp;chiffres est réutilisé par un
+nouveau salon, qui l’écrase. Aucun serveur ne supprime automatiquement les
+salons&#8239;: un salon abandonné peut donc rester dans la base jusqu’à l’un de
+ces deux événements. Vous pouvez demander une suppression plus rapide grâce aux
+<a href="#delete-fr">étapes ci-dessous</a>.</p>
+<p>La caméra sert uniquement à scanner le QR code du salon d’un ami. Rien
+n’est enregistré ni envoyé.</p>
+<p>Les parties «&#8239;Même téléphone&#8239;» restent sur votre appareil et n’envoient rien.</p>
+
+<h2>Publicité : Google AdMob</h2>
+<p>Golaria est gratuit et financé par la publicité : une bannière en bas de
+l’écran et des vidéos récompensées facultatives. Une vidéo récompensée ne se
+lance que si vous touchez un bouton qui l’indique (par exemple
+«&#8239;Jouer seul · regarde une vidéo&#8239;» pour d’autres parties, ou
+«&#8239;Indice · regarde une vidéo&#8239;») ; il n’y a aucune publicité plein
+écran que vous n’avez pas demandée. Chacun a une partie gratuite par jour, et
+si aucune vidéo n’est disponible, la partie démarre gratuitement. Pour afficher
+et mesurer les publicités, Google peut traiter l’identifiant publicitaire de
+votre appareil (IDFA sur iPhone, identifiant publicitaire sur Android)
+<strong>uniquement si vous l’autorisez</strong>, ainsi que vos interactions
+avec les publicités, une localisation approximative déduite de l’adresse IP et
+des informations de base sur l’appareil.</p>
+<p><strong>Sur iPhone et iPad</strong>, l’application demande votre
+autorisation (App Tracking Transparency) avant que l’identifiant de votre
+appareil puisse servir à la publicité. Si vous refusez, vous voyez toujours des
+publicités et pouvez toujours jouer ; elles sont simplement moins
+pertinentes. Modifiable dans Réglages iOS → Confidentialité et sécurité → Suivi.</p>
+<p><strong>Dans l’Espace économique européen, au Royaume-Uni, en Suisse et dans
+certains États américains</strong>, l’application affiche le message de
+consentement de Google au premier lancement. Vous pouvez changer votre réponse
+dans <strong>Réglages → Confidentialité des pubs</strong>.</p>
+
+<h2>Statistiques et rapports de plantage : Google Firebase</h2>
+<p>Nous utilisons Firebase Analytics et Firebase Crashlytics pour comprendre
+l’utilisation de l’application et corriger les bugs : événements d’utilisation
+(jeu joué, fin d’une manche, langue, thème), rapports de plantage, modèle de
+l’appareil, version du système et de l’application, identifiant aléatoire
+d’instance. Ces données ne sont liées ni à votre nom ni à vos coordonnées.
+Firebase Analytics n’utilise pas votre identifiant publicitaire et ses données
+ne servent pas à la publicité. Les statistiques sont conservées 14&nbsp;mois
+au plus, les rapports de plantage 90&nbsp;jours.</p>
+
+<h2>Enfants</h2>
+<p>Golaria est une application de quiz de football tout public. Elle ne
+s’adresse pas aux enfants de moins de 13&nbsp;ans et nous ne collectons pas
+sciemment de données personnelles les concernant.</p>
+
+<h2>Vos droits (RGPD, UK GDPR, CCPA / CPRA)</h2>
+<p>Selon votre lieu de résidence, vous pouvez accéder à vos données, les
+rectifier ou les supprimer, vous opposer à leur utilisation ou la limiter,
+retirer votre consentement et refuser leur «&#8239;vente&#8239;» ou leur
+«&#8239;partage&#8239;» à des fins de publicité ciblée. Le plus rapide :</p>
+<ul>
+  <li>modifier ou retirer le consentement publicitaire : <strong>Réglages → Confidentialité des pubs</strong> ;</li>
+  <li>arrêter le suivi : Réglages iOS → Confidentialité et sécurité → Suivi, ou supprimer l’identifiant publicitaire sur Android ;</li>
+  <li>supprimer votre nom en ligne et votre identifiant anonyme : <strong>Réglages → En ligne → Supprimer les données en ligne</strong> (voir <a href="#delete-fr">Comment supprimer vos données</a>) ;</li>
+  <li>supprimer tout ce que l’application a enregistré sur l’appareil : supprimer l’application.</li>
+</ul>
+<p>Pour toute autre demande, écrivez-nous : nous répondons sous 30&nbsp;jours.
+Vous pouvez aussi saisir l’autorité de protection des données de votre pays.</p>
+
+<h2>Responsable du traitement et bases légales</h2>
+<p>Le responsable du traitement est Mohammad Sami, développeur indépendant
+(<a href="mailto:mohammad.sami.apps@gmail.com">mohammad.sami.apps@gmail.com</a>).
+Lorsque le RGPD ou le UK GDPR s’applique, nous nous appuyons sur&#8239;:</p>
+<ul>
+  <li>le <strong>consentement</strong> pour les publicités personnalisées, la
+      demande App Tracking Transparency sur iPhone et iPad et le message de
+      consentement de Google (UMP) dans l’EEE, au Royaume-Uni et en Suisse. Vous
+      pouvez le retirer à tout moment (voir «&#8239;Vos droits&#8239;»)&#8239;;</li>
+  <li>l’<strong>intérêt légitime</strong> pour faire fonctionner les salons en
+      ligne (pseudo et identifiant anonyme), les rapports de plantage et les
+      statistiques de base, afin que l’application fonctionne, reste stable et
+      puisse être améliorée. Vous pouvez vous y opposer à tout moment en nous écrivant.</li>
+</ul>
+
+<h2 id="delete-fr">Comment supprimer vos données</h2>
+<ul>
+  <li><strong>Dans l’application&#8239;:</strong> <strong>Réglages → En ligne →
+      Supprimer les données en ligne</strong>. Cela supprime votre identifiant
+      anonyme et efface le pseudo en ligne enregistré sur votre téléphone. Si
+      vous êtes dans un salon, quittez-le d’abord (bouton retour)&#8239;: en
+      quittant, votre entrée est retirée du salon. Si vous ne pouvez pas le
+      quitter, ou si un salon terminé affiche encore votre pseudo, écrivez-nous.</li>
+  <li><strong>Par e-mail&#8239;:</strong> écrivez à
+      <a href="mailto:mohammad.sami.apps@gmail.com?subject=Golaria%20data%20deletion">mohammad.sami.apps@gmail.com</a>
+      en indiquant, si vous les connaissez, le code du salon et le pseudo&#8239;;
+      nous supprimerons les données du salon sous 30&nbsp;jours.</li>
+  <li><strong>Tout ce qui est sur votre appareil</strong> (scores, réglages)&#8239;: supprimez l’application.</li>
+  <li><strong>Données publicitaires et statistiques détenues par Google&#8239;:</strong>
+      réinitialisez votre identifiant publicitaire ou utilisez les contrôles
+      indiqués dans «&#8239;Vos droits&#8239;».</li>
+</ul>
+<p>Pour signaler un joueur, utilisez <strong>Réglages → Aide et assistance</strong>
+ou écrivez-nous.</p>
+
+<h2>Contact</h2>
+<p>Mohammad Sami · <a href="mailto:mohammad.sami.apps@gmail.com">mohammad.sami.apps@gmail.com</a></p>
+</section>
+
+<section lang="es" id="es">
+<h1>Política de privacidad de Golaria</h1>
+<p class="muted">Última actualización: 4 de diciembre de 2026 · <a href="#en">English</a> · <a href="#ar">العربية</a> · <a href="#fr">Français</a></p>
+
+<p>Golaria es una aplicación de preguntas de fútbol para iPhone, iPad y Android,
+creada por Mohammad Sami («nosotros»). Esta página explica en lenguaje sencillo
+qué datos usa la app y qué opciones tienes. Si hay alguna diferencia, prevalece
+la versión en inglés.</p>
+<p><strong>Responsable del tratamiento:</strong> Mohammad Sami,
+<a href="mailto:mohammad.sami.apps@gmail.com">mohammad.sami.apps@gmail.com</a>.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>No hay cuentas. Nunca te pedimos el correo electrónico ni el número de teléfono.</li>
+  <li>No vendemos datos. Lo único que guardamos nosotros es un apodo y un ID anónimo aleatorio, que sirven para que funcionen las salas en línea.</li>
+  <li>Tus puntuaciones y ajustes se guardan solo en tu dispositivo.</li>
+  <li>Si juegas en una sala en línea con amigos, el apodo que escribes y tu puntuación en esa sala los ven los demás jugadores de la sala.</li>
+  <li>La app muestra anuncios de Google AdMob y usa Google Firebase para medir el uso y notificar fallos.</li>
+  <li>Para borrar tus datos en línea, consulta <a href="#delete-es">Cómo borrar tus datos</a>.</li>
+  <li>Puedes cambiar tus opciones de anuncios en cualquier momento en
+      <strong>Ajustes → Opciones de privacidad de anuncios</strong> (donde esté disponible) y en los ajustes de tu teléfono.</li>
+</ul>
+
+<h2>Datos guardados en tu dispositivo</h2>
+<p>Tus puntuaciones, los equipos recientes y los ajustes (idioma, apariencia,
+sonidos, vibración) se guardan solo en tu dispositivo. No se nos envían. Puedes
+borrarlos eliminando la app.</p>
+
+<h2>Jugar en línea con amigos</h2>
+<p>Las salas en línea usan Google Firebase (autenticación anónima y Realtime
+Database). La app inicia sesión con un ID anónimo aleatorio (sin correo, sin
+contraseña, sin cuenta que crear). Cuando creas una sala o te unes a una,
+guarda en ella: el apodo que escribes, las puntuaciones de tus respuestas y si
+sigues conectado. Estos datos se almacenan en nuestra propia base de datos
+Firebase Realtime Database. A una sala se entra con un código de 4 cifras (o un
+código QR) que comparte el anfitrión; no hay lista pública de salas ni chat, y
+cualquiera que tenga el código puede ver los apodos y las puntuaciones de esa
+sala. No uses tu nombre completo ni datos personales como apodo; los nombres con
+insultos o palabras ofensivas se rechazan. Si denuncias a un jugador, usamos lo
+que nos envíes solo para investigar la denuncia.</p>
+<p><strong>Cuánto tiempo se conservan los datos de una sala.</strong> Los datos de
+una sala se borran cuando el anfitrión la cierra, y tu propia entrada se elimina
+cuando sales de ella. Una sala está pensada para durar 2 horas; una sala caducada
+se elimina la próxima vez que la app de su anfitrión hace limpieza, o cuando su
+código de 4 cifras se reutiliza en una sala nueva, que la sobrescribe. No hay
+ningún servidor que borre las salas automáticamente, así que una sala abandonada
+puede permanecer en la base de datos hasta que ocurra una de esas dos cosas.
+Puedes pedir que se elimine antes con <a href="#delete-es">los pasos de abajo</a>.</p>
+<p>La cámara se usa solo para escanear el código QR de la sala de un amigo. No se
+guarda ni se envía nada.</p>
+<p>Las partidas «Mismo móvil» se quedan en tu dispositivo y no envían nada.</p>
+
+<h2>Publicidad: Google AdMob</h2>
+<p>Golaria es gratis y se financia con anuncios: un banner en la parte inferior de
+la pantalla y vídeos con recompensa opcionales. Un vídeo con recompensa solo se
+reproduce si tocas un botón que lo indica (por ejemplo «Jugar · mira un vídeo»
+para más partidas, o «Pista · mira un vídeo»); no hay anuncios a pantalla
+completa que no hayas pedido. Todos tienen una partida gratis al día, y si no hay
+ningún vídeo disponible, la partida empieza gratis. Los anuncios los
+proporciona Google AdMob. Para mostrarlos y medirlos, Google puede tratar:</p>
+<ul>
+  <li>el identificador de publicidad de tu dispositivo (IDFA en iPhone, ID de
+      publicidad en Android), <strong>solo si lo permites</strong>;</li>
+  <li>las interacciones con los anuncios (cuáles se mostraron o se tocaron), una
+      ubicación aproximada deducida de tu dirección IP e información básica del
+      dispositivo (modelo, sistema operativo, idioma).</li>
+</ul>
+<p><strong>En iPhone y iPad</strong>, la app pide tu permiso (App Tracking
+Transparency) antes de que el identificador de tu dispositivo pueda usarse para
+publicidad. Si eliges «Pedir a la app que no rastree», sigues viendo anuncios y
+puedes jugar igual; solo son menos relevantes. Puedes cambiarlo en Ajustes de iOS →
+Privacidad y seguridad → Rastreo.</p>
+<p><strong>En el Espacio Económico Europeo, el Reino Unido, Suiza y algunos estados
+de EE. UU.</strong>, la app muestra el mensaje de consentimiento de Google la primera
+vez que la abres. Puedes cambiar tu respuesta en cualquier momento en
+<strong>Ajustes → Opciones de privacidad de anuncios</strong>.</p>
+<p><strong>En Android</strong>, puedes restablecer o borrar tu ID de publicidad en
+Ajustes → Privacidad → Anuncios (o Google → Anuncios).</p>
+<p>Política de Google: <a href="https://policies.google.com/technologies/partner-sites">Cómo usa Google la información de las apps que usan sus servicios</a>.</p>
+
+<h2>Estadísticas y informes de fallos: Google Firebase</h2>
+<p>Usamos Firebase Analytics y Firebase Crashlytics para entender cómo se usa la
+app y corregir errores. Recogen:</p>
+<ul>
+  <li>eventos de uso, como qué juego se jugó, cómo terminó una ronda y los ajustes
+      de la app (idioma, tema);</li>
+  <li>informes de fallos e información técnica: modelo del dispositivo, versión del
+      sistema operativo, versión de la app y un identificador aleatorio de instancia.</li>
+</ul>
+<p>Estos datos no están vinculados a tu nombre ni a tus datos de contacto, y no los
+usamos para identificarte. Firebase Analytics no usa tu identificador de
+publicidad y sus datos no se utilizan para publicidad. Los datos de analítica se
+conservan como máximo 14 meses y los informes de fallos 90 días; después Google
+los elimina. Política de Google: <a href="https://firebase.google.com/support/privacy">Privacidad y seguridad en Firebase</a>.</p>
+
+<table>
+  <tr><th>Servicio</th><th>Qué usa</th><th>Para qué</th></tr>
+  <tr><td>Google AdMob</td><td>ID de publicidad / IDFA (con tu consentimiento), interacciones con anuncios, ubicación por IP, información del dispositivo</td><td>Mostrar y medir anuncios</td></tr>
+  <tr><td>Firebase Analytics</td><td>Eventos de uso, ID de instancia de la app, información del dispositivo</td><td>Saber qué juegos se juegan</td></tr>
+  <tr><td>Firebase Auth + Realtime Database</td><td>ID anónimo aleatorio, apodo y puntuaciones de la sala (solo salas en línea)</td><td>Gestionar las salas en línea con amigos</td></tr>
+  <tr><td>Firebase Crashlytics</td><td>Informes de fallos, dispositivo y versión de la app</td><td>Corregir fallos</td></tr>
+</table>
+
+<h2>Menores</h2>
+<p>Golaria es una app de preguntas de fútbol para todo el público. No está dirigida
+a menores de 13 años y no recogemos a sabiendas datos personales de ellos. Si
+crees que un menor ha usado la app y se han recogido datos personales,
+escríbenos y te ayudaremos a eliminarlos.</p>
+
+<h2>Responsable y bases jurídicas</h2>
+<p>El responsable del tratamiento es Mohammad Sami, desarrollador individual
+(<a href="mailto:mohammad.sami.apps@gmail.com">mohammad.sami.apps@gmail.com</a>).
+Cuando se aplica el RGPD o el UK GDPR, nos basamos en:</p>
+<ul>
+  <li>el <strong>consentimiento</strong> para los anuncios personalizados, la
+      solicitud de App Tracking Transparency en iPhone y iPad y el mensaje de
+      consentimiento de Google (UMP) en el EEE, el Reino Unido y Suiza. Puedes
+      retirarlo en cualquier momento (véase «Tus derechos»);</li>
+  <li>el <strong>interés legítimo</strong> para el funcionamiento de las salas en
+      línea (apodo e ID anónimo), los informes de fallos y la analítica básica,
+      para que la app funcione, sea estable y pueda mejorarse. Puedes oponerte en
+      cualquier momento escribiéndonos.</li>
+</ul>
+
+<h2>Tus derechos (RGPD, UK GDPR, CCPA / CPRA)</h2>
+<p>Según dónde vivas, tienes derecho a acceder a tus datos personales, rectificarlos
+o suprimirlos, a oponerte a su uso o limitarlo, a retirar tu consentimiento y a
+rechazar la «venta» o el «uso compartido» de datos personales para publicidad
+dirigida. Lo más rápido:</p>
+<ul>
+  <li>cambiar o retirar el consentimiento de anuncios: <strong>Ajustes → Opciones de privacidad de anuncios</strong> en la app;</li>
+  <li>dejar de ser rastreado: Ajustes de iOS → Privacidad y seguridad → Rastreo, o borrar el ID de publicidad en Android;</li>
+  <li>borrar tu nombre en línea y tu ID anónimo: <strong>Ajustes → En línea → Borrar datos en línea</strong> en la app (véase <a href="#delete-es">Cómo borrar tus datos</a>);</li>
+  <li>borrar todo lo que la app guardó en tu dispositivo: eliminar la app.</li>
+</ul>
+<p>Para cualquier otra petición, escríbenos y responderemos en un plazo de 30 días.
+También puedes reclamar ante la autoridad de protección de datos de tu país.</p>
+
+<h2 id="delete-es">Cómo borrar tus datos</h2>
+<ul>
+  <li><strong>En la app:</strong> <strong>Ajustes → En línea → Borrar datos en
+      línea</strong>. Esto borra tu ID anónimo y olvida el apodo en línea guardado
+      en tu teléfono. Si estás en una sala en línea, sal primero de ella (botón
+      atrás): al salir se elimina tu entrada de la sala. Si no puedes salir, o una
+      sala terminada aún muestra tu apodo, escríbenos.</li>
+  <li><strong>Por correo:</strong> escribe a
+      <a href="mailto:mohammad.sami.apps@gmail.com?subject=Golaria%20data%20deletion">mohammad.sami.apps@gmail.com</a>
+      indicando, si los recuerdas, el código de la sala y el apodo, y borraremos
+      los datos de la sala en un plazo de 30 días.</li>
+  <li><strong>Todo lo que hay en tu dispositivo</strong> (puntuaciones, ajustes): elimina la app.</li>
+  <li><strong>Datos de publicidad y analítica en poder de Google:</strong>
+      restablece tu ID de publicidad o usa los controles indicados en «Tus derechos».</li>
+</ul>
+<p>Para denunciar a un jugador, usa <strong>Ajustes → Ayuda y soporte</strong> o
+escríbenos.</p>
+
+<h2>Cambios</h2>
+<p>Si esta política cambia, actualizaremos esta página y la fecha de arriba.</p>
+
+<h2>Contacto</h2>
+<p>Mohammad Sami · <a href="mailto:mohammad.sami.apps@gmail.com">mohammad.sami.apps@gmail.com</a></p>
 </section>
 
 </main>
