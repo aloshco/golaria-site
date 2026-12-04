@@ -64,16 +64,17 @@ Database). The app signs in with a random anonymous ID (no email, no
 password, no account to create). When you create or join a room it stores in
 the room: the nickname you type, your answers' scores and whether you are
 still connected. This data is stored in our own Firebase Realtime Database.
-A room is joined with a 4-digit code (or QR code) shared by the host; there
-is no public list of rooms and no chat, and anyone who has the code can see
-the nickname and scores in that room. Please do not use your full name or
+A room is joined with a 6-digit code (or QR code) shared by the host; there
+is no public list of rooms and no chat. The room code works as the invitation:
+only the players in the room can see its contents (nicknames and scores), and a
+player removed by the host cannot rejoin that room. Please do not use your full name or
 personal details as a nickname; names with insults or offensive words are
 refused. If you report a player, we use the details you send us only to
 look into the report.</p>
 <p><strong>How long room data is kept.</strong> Room data is deleted when the
 host closes the room, and your own entry is removed when you leave it. A room
 is meant to last 2 hours; an expired room is removed the next time its host's
-app tidies up, or when its 4-digit code is next reused by a new room, which
+app tidies up, or when its 6-digit code is next reused by a new room, which
 overwrites it. We run no server that deletes rooms automatically, so an
 abandoned room can stay in the database until one of those things happens.
 You can have it removed sooner with <a href="#delete">the steps below</a>.</p>
@@ -217,13 +218,13 @@ email us.</p>
 <p>تستخدم الغرف عبر الإنترنت خدمة Google Firebase (تسجيل دخول مجهول وقاعدة بيانات فورية).
 عند إنشاء غرفة أو الانضمام إليها يسجّل التطبيق دخولك بمعرّف عشوائي مجهول (بلا بريد ولا كلمة مرور)
 ويحفظ في الغرفة: الاسم المستعار الذي تكتبه ونقاطك وحالة اتصالك. تُخزَّن هذه البيانات في قاعدة بيانات
-Firebase Realtime Database الخاصة بنا. يتم الانضمام إلى الغرفة برمز من 4 أرقام (أو رمز QR) يشاركه المضيف؛
-لا توجد قائمة عامة بالغرف ولا محادثة، وكل من لديه الرمز يرى الاسم المستعار والنقاط في تلك الغرفة.
+Firebase Realtime Database الخاصة بنا. يتم الانضمام إلى الغرفة برمز من 6 أرقام (أو رمز QR) يشاركه المضيف؛
+لا توجد قائمة عامة بالغرف ولا محادثة. الرمز هو الدعوة إلى الغرفة: لا يرى محتواها (الأسماء المستعارة والنقاط) إلا اللاعبون الموجودون فيها، ولا يستطيع لاعب أزاله المضيف العودة إلى تلك الغرفة.
 لا تستخدم اسمك الكامل أو بياناتك الشخصية اسمًا مستعارًا. تُرفض الأسماء التي تحتوي على شتائم أو كلمات مسيئة.
 إذا أبلغت عن لاعب فإننا نستخدم ما ترسله لنا للنظر في البلاغ فقط.</p>
 <p><strong>مدة الاحتفاظ ببيانات الغرفة.</strong> تُحذف بيانات الغرفة عندما يغلقها المضيف، ويُحذف سجلّك منها عندما تغادرها.
 الغرفة مخصصة لتدوم ساعتين؛ وتُزال الغرفة المنتهية عند تنظيف تطبيق مضيفها في المرة التالية، أو عندما يُعاد استخدام
-رمزها المكوّن من 4 أرقام في غرفة جديدة فتحلّ محلها. لا نشغّل خادمًا يحذف الغرف تلقائيًا، لذا قد تبقى غرفة مهجورة
+رمزها المكوّن من 6 أرقام في غرفة جديدة فتحلّ محلها. لا نشغّل خادمًا يحذف الغرف تلقائيًا، لذا قد تبقى غرفة مهجورة
 في قاعدة البيانات إلى أن يحدث أحد هذين الأمرين. يمكنك طلب إزالتها أسرع بالخطوات في <a href="#delete-ar">القسم أدناه</a>.</p>
 <p>تُستخدم الكاميرا فقط لمسح رمز QR لغرفة صديقك، ولا يُحفظ منها أو يُرسل أي شيء.</p>
 <p>ألعاب «هاتف واحد» تبقى على جهازك ولا ترسل شيئًا.</p>
@@ -315,9 +316,10 @@ aléatoire (ni e-mail, ni mot de passe, ni compte à créer). Quand vous créez 
 rejoignez un salon, elle y enregistre : le pseudo que vous saisissez, vos
 points et votre état de connexion. Ces données sont stockées dans notre
 propre base Firebase Realtime Database. On rejoint un salon avec un code à
-4&nbsp;chiffres (ou un QR code) partagé par l’hôte&#8239;; il n’existe ni liste
-publique de salons ni messagerie, et toute personne qui a le code voit les
-pseudos et les points de ce salon. N’utilisez pas votre nom complet ni
+6&nbsp;chiffres (ou un QR code) partagé par l’hôte&#8239;; il n’existe ni liste
+publique de salons ni messagerie. Le code est l’invitation&#8239;: seuls les
+joueurs présents dans le salon voient son contenu (pseudos et points), et un
+joueur exclu par l’hôte ne peut pas y revenir. N’utilisez pas votre nom complet ni
 d’informations personnelles comme pseudo ; les noms injurieux ou offensants
 sont refusés. Si vous signalez un joueur, nous n’utilisons les informations
 que vous nous envoyez que pour examiner ce signalement.</p>
@@ -325,7 +327,7 @@ que vous nous envoyez que pour examiner ce signalement.</p>
 d’un salon sont supprimées quand l’hôte le ferme, et votre propre entrée est
 retirée quand vous le quittez. Un salon est prévu pour durer 2&nbsp;heures&#8239;;
 un salon expiré est supprimé la prochaine fois que l’application de son hôte
-fait le ménage, ou lorsque son code à 4&nbsp;chiffres est réutilisé par un
+fait le ménage, ou lorsque son code à 6&nbsp;chiffres est réutilisé par un
 nouveau salon, qui l’écrase. Aucun serveur ne supprime automatiquement les
 salons&#8239;: un salon abandonné peut donc rester dans la base jusqu’à l’un de
 ces deux événements. Vous pouvez demander une suppression plus rapide grâce aux
@@ -459,17 +461,17 @@ Database). La app inicia sesión con un ID anónimo aleatorio (sin correo, sin
 contraseña, sin cuenta que crear). Cuando creas una sala o te unes a una,
 guarda en ella: el apodo que escribes, las puntuaciones de tus respuestas y si
 sigues conectado. Estos datos se almacenan en nuestra propia base de datos
-Firebase Realtime Database. A una sala se entra con un código de 4 cifras (o un
-código QR) que comparte el anfitrión; no hay lista pública de salas ni chat, y
-cualquiera que tenga el código puede ver los apodos y las puntuaciones de esa
-sala. No uses tu nombre completo ni datos personales como apodo; los nombres con
+Firebase Realtime Database. A una sala se entra con un código de 6 cifras (o un
+código QR) que comparte el anfitrión; no hay lista pública de salas ni chat. El código es la invitación:
+solo los jugadores que están en la sala ven su contenido (apodos y
+puntuaciones), y un jugador expulsado por el anfitrión no puede volver a entrar en ella. No uses tu nombre completo ni datos personales como apodo; los nombres con
 insultos o palabras ofensivas se rechazan. Si denuncias a un jugador, usamos lo
 que nos envíes solo para investigar la denuncia.</p>
 <p><strong>Cuánto tiempo se conservan los datos de una sala.</strong> Los datos de
 una sala se borran cuando el anfitrión la cierra, y tu propia entrada se elimina
 cuando sales de ella. Una sala está pensada para durar 2 horas; una sala caducada
 se elimina la próxima vez que la app de su anfitrión hace limpieza, o cuando su
-código de 4 cifras se reutiliza en una sala nueva, que la sobrescribe. No hay
+código de 6 cifras se reutiliza en una sala nueva, que la sobrescribe. No hay
 ningún servidor que borre las salas automáticamente, así que una sala abandonada
 puede permanecer en la base de datos hasta que ocurra una de esas dos cosas.
 Puedes pedir que se elimine antes con <a href="#delete-es">los pasos de abajo</a>.</p>
